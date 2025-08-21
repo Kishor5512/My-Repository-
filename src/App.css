@@ -36,3 +36,237 @@
     transform: rotate(360deg);
   }
 }
+body, html {
+  margin: 10px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  background-image: url(C:\Users\dell\Desktop\project1\public\images\back.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  align-items: center;
+  text-align: center;
+  size: fixed;
+ 
+}
+
+
+.app {
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+@keyframes rotateY360 {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+.title {
+  text-align: center;
+  color: #50C878;
+  font-size: 32px;
+  margin-bottom: 30px;
+  animation: rotateY360 10s linear infinite;
+}
+
+.card {
+  background:#04f554b4;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  
+}
+
+.label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.select {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-card {
+  background: #355E3B;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #2d3748;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+input{
+  
+  color:black;
+}
+
+.info-label {
+  font-weight: 600;
+}
+
+
+.disease-block {
+  margin-bottom: 16px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.disease-title {
+  color: #b91c1c;
+  margin-bottom: 4px;
+}
+
+.message {
+  text-align: center;
+  color: #555;
+}
+.crop-image{
+  height:300px;
+  width: 300px;
+}
+.disease-image{
+  height: 180px;
+  width: 180px;
+}
+input[type='text']{
+  width: 500px;
+}
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.card,
+.info-card {
+
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.crop-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.crop-item {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.crop-item:hover {
+  background-color: #f0f0f0;
+}
+
+.info-section {
+  margin-bottom: 20px;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+
+
+.disease-block {
+  margin-bottom: 20px;
+}
+
+.disease-title {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.disease-image {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 10px;
+}
+
+.back-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #007b5e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.back-btn:hover {
+  background-color: #005f44;
+}
+.info-value{
+  color: black;
+}
+#logo{
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  background-image: url("C:\Users\dell\Desktop\project1\public\images\farmelogo.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+ justify-self: center;
+  align-self: center;
+}
+body{
+  text-align: center;
+}
+
+
